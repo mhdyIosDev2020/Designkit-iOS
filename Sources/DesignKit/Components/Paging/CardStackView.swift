@@ -37,7 +37,7 @@ public struct CardStackView<Content: View>: View {
     @State private var stackShiftProgress: CGFloat = 0
 
     /// The tilt a card reaches right at the dismiss threshold.
-    private let maxDragTilt: Angle = .degrees(30)
+    private let maxDragTilt: Angle = .degrees(0)
 
     /// Pivot point for the tilt, below the card's own bottom edge (y > 1 in
     /// UnitPoint terms) rather than dead-center — this is what makes the

@@ -10,7 +10,6 @@ public struct SimpleButtonStyle {
     public var background: Color
     public var foreground: Color
     public var loadingBackground: Color
-    /// Drawn as a 1pt outline when set (used by `.secondary`).
     public var border: Color?
 
     public init(

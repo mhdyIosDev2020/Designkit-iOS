@@ -6,8 +6,8 @@
 //
 import SwiftUI
 
-struct LinkButtonStyle: ButtonStyle {
-    func makeBody(configuration: Self.Configuration) -> some View {
+public struct LinkButtonStyle: ButtonStyle {
+    public func makeBody(configuration: Self.Configuration) -> some View {
         configuration.label
             .font(.body)
             .foregroundColor(.blue)
